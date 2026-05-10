@@ -1,0 +1,383 @@
+/* =============================================
+   MSYSTEM — style.css
+   Paleta y variables globales
+   ============================================= */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cream:        #F5F2ED;
+  --charcoal:     #1C1C1E;
+  --slate:        #4A4A52;
+  --warm-gray:    #9A9590;
+  --accent:       #BFA882;
+  --accent-light: #D4C4A8;
+  --white:        #FFFFFF;
+  --border:       rgba(26,26,30,0.10);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--charcoal);
+  font-weight: 300;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* =============================================
+   NAVEGACIÓN
+   ============================================= */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 4rem;
+  background: rgba(245,242,237,0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--charcoal);
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--slate);
+  text-decoration: none;
+  transition: color 0.25s;
+}
+
+.nav-links a:hover { color: var(--accent); }
+
+/* =============================================
+   HERO
+   ============================================= */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 8rem 2rem 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 40%, rgba(191,168,130,0.13) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.6rem;
+  animation: fadeUp 0.9s ease both;
+}
+
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3.2rem, 8vw, 7rem);
+  font-weight: 300;
+  line-height: 1.07;
+  color: var(--charcoal);
+  animation: fadeUp 0.9s 0.15s ease both;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.hero-sub {
+  margin-top: 1.8rem;
+  font-size: 1rem;
+  color: var(--warm-gray);
+  max-width: 440px;
+  animation: fadeUp 0.9s 0.3s ease both;
+}
+
+.hero-line {
+  width: 48px;
+  height: 1px;
+  background: var(--accent);
+  margin: 2.4rem auto 0;
+  animation: fadeUp 0.9s 0.45s ease both;
+}
+
+/* =============================================
+   SECCIONES GENERALES
+   ============================================= */
+section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
+}
+
+.section-tag {
+  font-size: 0.68rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.8rem;
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--charcoal);
+  margin-bottom: 2rem;
+}
+
+.section-divider {
+  width: 36px;
+  height: 1px;
+  background: var(--accent);
+  margin-bottom: 2rem;
+}
+
+.section-text {
+  font-size: 1.02rem;
+  color: var(--slate);
+  max-width: 640px;
+  line-height: 1.9;
+}
+
+.sep {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  height: 1px;
+  background: var(--border);
+}
+
+/* =============================================
+   INTEGRANTES
+   ============================================= */
+.member-grid {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.member-photo-wrap {
+  flex: 0 0 auto;
+  position: relative;
+}
+
+.member-photo {
+  width: 220px;
+  height: 280px;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  filter: grayscale(15%) contrast(1.04);
+}
+
+.member-photo-frame {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 220px;
+  height: 280px;
+  border: 1.5px solid var(--accent-light);
+  z-index: -1;
+}
+
+.member-info { flex: 1; padding-top: 0.5rem; }
+
+.member-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.75rem;
+  font-weight: 400;
+  color: var(--charcoal);
+  margin-bottom: 0.4rem;
+}
+
+.member-role {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.4rem;
+}
+
+.member-detail {
+  font-size: 0.9rem;
+  color: var(--warm-gray);
+  line-height: 1.8;
+}
+
+/* =============================================
+   TARJETAS DE CONTENIDO (Visión / Lugares)
+   ============================================= */
+.content-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 3rem 3.2rem;
+  margin-top: 1rem;
+  position: relative;
+}
+
+.content-card::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--accent) 0%, var(--accent-light) 100%);
+}
+
+.quote-mark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 5rem;
+  line-height: 0.6;
+  color: var(--accent-light);
+  margin-bottom: 1.2rem;
+  display: block;
+}
+
+/* =============================================
+   MAPA
+   ============================================= */
+.map-wrap {
+  margin-top: 1rem;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.map-wrap iframe {
+  width: 100%;
+  height: 380px;
+  border: 0;
+  display: block;
+  filter: grayscale(20%) contrast(1.05);
+  transition: filter 0.4s;
+}
+
+.map-wrap:hover iframe {
+  filter: grayscale(0%) contrast(1);
+}
+
+.map-overlay-tag {
+  position: absolute;
+  bottom: 1.2rem;
+  left: 1.4rem;
+  background: var(--charcoal);
+  color: var(--cream);
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.5rem 1rem;
+  pointer-events: none;
+}
+
+/* =============================================
+   CONTACTO
+   ============================================= */
+.contact-inner {
+  background: var(--charcoal);
+  color: var(--cream);
+  padding: 4rem 3.5rem;
+  margin-top: 1rem;
+}
+
+.contact-inner .section-title { color: var(--cream); }
+.contact-inner .section-text  { color: rgba(245,242,237,0.7); }
+
+.contact-email {
+  display: inline-block;
+  margin-top: 1.6rem;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  color: var(--accent-light);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 2px;
+  transition: color 0.25s, border-color 0.25s;
+}
+
+.contact-email:hover {
+  color: var(--white);
+  border-color: var(--white);
+}
+
+/* =============================================
+   FOOTER
+   ============================================= */
+footer {
+  text-align: center;
+  padding: 2.5rem 2rem;
+  font-size: 0.73rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--warm-gray);
+  border-top: 1px solid var(--border);
+}
+
+/* =============================================
+   ANIMACIONES
+   ============================================= */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.75s ease, transform 0.75s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =============================================
+   RESPONSIVE — Celular (max 680px)
+   ============================================= */
+@media (max-width: 680px) {
+  nav { padding: 1rem 1.4rem; }
+  .nav-links { gap: 1.2rem; }
+  section { padding: 4rem 1.4rem; }
+  .member-grid { flex-direction: column; }
+  .member-photo  { width: 180px; height: 230px; }
+  .member-photo-frame { width: 180px; height: 230px; }
+  .content-card  { padding: 2rem 1.6rem; }
+  .contact-inner { padding: 2.5rem 1.8rem; }
+}

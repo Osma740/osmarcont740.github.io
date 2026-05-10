@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bienvenidos a mi mundo — MSystem</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+  <!-- Hoja de estilos separada -->
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+
+<!-- =============================================
+     NAVEGACIÓN FIJA
+     ============================================= -->
+<nav>
+  <a class="nav-logo" href="#inicio">MSystem</a>
+  <ul class="nav-links">
+    <li><a href="#integrantes">Integrantes</a></li>
+    <li><a href="#vision">Visión</a></li>
+    <li><a href="#lugares">Lugares</a></li>
+    <li><a href="#ubicacion">Ubicación</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- =============================================
+     HERO — Pantalla de inicio
+     ============================================= -->
+<section class="hero" id="inicio">
+  <p class="hero-eyebrow">Portafolio Personal</p>
+  <h1 class="hero-title">Bienvenidos a<br><em>mi mundo</em></h1>
+  <p class="hero-sub">Logística · Tecnología · Empresa</p>
+  <div class="hero-line"></div>
+</section>
+
+<div class="sep"></div>
+
+<!-- =============================================
+     INTEGRANTES
+     ============================================= -->
+<section id="integrantes">
+  <p class="section-tag reveal">Equipo</p>
+  <h2 class="section-title reveal">Integrantes</h2>
+  <div class="section-divider reveal"></div>
+
+  <div class="member-grid reveal">
+    <!-- Foto desde el archivo assets/img/osmar.jpg -->
+    <div class="member-photo-wrap">
+      <img
+        class="member-photo"
+        src="assets/img/osmar.jpg"
+        alt="Osmar Daniel Contreras Padilla"
+      />
+      <div class="member-photo-frame"></div>
+    </div>
+
+    <div class="member-info">
+      <p class="member-role">Fundador &amp; Visionario</p>
+      <h3 class="member-name">Osmar Daniel<br>Contreras Padilla</h3>
+      <p class="member-detail">
+        Profesional en logística y tecnología con visión emprendedora.<br>
+        Apasionado por optimizar cadenas de suministro e implementar<br>
+        mejoras que generan impacto real en los negocios.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- =============================================
+     VISIÓN A 10 AÑOS
+     ============================================= -->
+<section id="vision">
+  <p class="section-tag reveal">Futuro</p>
+  <h2 class="section-title reveal">Mi visión a 10 años</h2>
+  <div class="section-divider reveal"></div>
+
+  <div class="content-card reveal">
+    <span class="quote-mark">"</span>
+    <p class="section-text">
+      Me visualizo como una persona con mejor desempeño y conocimiento
+      y ver que la empresa que empecé a construir dio frutos con una
+      hermosa familia y poder disfrutar de ella.
+    </p>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- =============================================
+     LUGARES QUE QUISIERA TRABAJAR
+     ============================================= -->
+<section id="lugares">
+  <p class="section-tag reveal">Aspiraciones</p>
+  <h2 class="section-title reveal">Lugares que quisiera trabajar</h2>
+  <div class="section-divider reveal"></div>
+
+  <div class="content-card reveal">
+    <span class="quote-mark">"</span>
+    <p class="section-text">
+      Mientras construyo mi empresa quisiera estar en empresas como
+      Spectrum o la Portuaria porque me gusta mi trabajo que es combinar
+      la logística con la tecnología, poder implementar mejoras y procesos
+      para desarrollar una mejor rentabilidad y una mejor cadena de
+      suministro. Me gustaría estar en la Portuaria porque me gusta
+      arreglar problemas y la Portuaria tiene grandes problemas que son
+      un cuello de botella.
+    </p>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- =============================================
+     UBICACIÓN — OpenStreetMap (gratuito, sin API key)
+     ============================================= -->
+<section id="ubicacion">
+  <p class="section-tag reveal">Dónde estamos</p>
+  <h2 class="section-title reveal">Ubicación</h2>
+  <div class="section-divider reveal"></div>
+
+  <p class="section-text reveal" style="margin-bottom:1.8rem;">
+    Nos encontramos en Guatemala, Escuintla —
+    Autopista a Puerto Quetzal, KM 63.
+  </p>
+
+  <div class="map-wrap reveal">
+    <!--
+      OpenStreetMap embed — completamente gratuito, sin API Key.
+      Parámetros:
+        bbox   = coordenadas del área visible (lon_min, lat_min, lon_max, lat_max)
+        layer  = mapnik (estilo estándar del mapa)
+        marker = latitud,longitud del pin rojo
+    -->
+    <iframe
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-90.8044945%2C14.2617425%2C-90.7644945%2C14.3017425&amp;layer=mapnik&amp;marker=14.2817425%2C-90.7844945"
+      allowfullscreen=""
+      loading="lazy"
+      title="Ubicación KM 63 Escuintla Guatemala">
+    </iframe>
+
+    <span class="map-overlay-tag">KM 63 · Escuintla, Guatemala</span>
+
+    <div style="position:absolute;top:1rem;right:1rem;">
+      <a
+        href="https://www.openstreetmap.org/?mlat=14.2817425&mlon=-90.7844945#map=15/14.2817425/-90.7844945"
+        target="_blank"
+        style="font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);text-decoration:none;">
+        Ver mapa completo ↗
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- =============================================
+     CONTACTO
+     ============================================= -->
+<section id="contacto" style="padding-top:6rem; padding-bottom:6rem;">
+  <p class="section-tag reveal">Hablemos</p>
+  <h2 class="section-title reveal">Contáctenos</h2>
+  <div class="section-divider reveal"></div>
+
+  <div class="contact-inner reveal">
+    <p class="section-text">
+      Si deseas comunicarte con nosotros para más información, dudas
+      o sugerencias, puedes contactarnos por medio de nuestro correo
+      electrónico. Con gusto te atenderemos lo antes posible.
+    </p>
+    <a class="contact-email" href="mailto:Msystems@gmail.edu.gt">
+      Msystems@gmail.edu.gt
+    </a>
+  </div>
+</section>
+
+<!-- =============================================
+     FOOTER
+     ============================================= -->
+<footer>
+  &copy; 2026 &nbsp;·&nbsp; MSystem &nbsp;·&nbsp; Osmar Daniel Contreras Padilla
+</footer>
+
+<!-- JavaScript al final para no bloquear la carga de la página -->
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
